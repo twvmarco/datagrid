@@ -1,0 +1,16 @@
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\bin\Debug\net8.0-windows\DataView.exe
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\bin\Debug\net8.0-windows\DataView.deps.json
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\bin\Debug\net8.0-windows\DataView.runtimeconfig.json
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\bin\Debug\net8.0-windows\DataView.dll
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\bin\Debug\net8.0-windows\DataView.pdb
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.DataGridView.resources
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.csproj.GenerateResource.cache
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.AssemblyInfoInputs.cache
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.AssemblyInfo.cs
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.csproj.CoreCompileInputs.cache
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.dll
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\refint\DataView.dll
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.pdb
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\DataView.genruntimeconfig.cache
+C:\Users\ashle\OneDrive\Escritorio\MarcoVsCprogram.c\DataView\DataView\obj\Debug\net8.0-windows\ref\DataView.dll
